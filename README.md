@@ -1,6 +1,6 @@
 # Collet & Kiln
-checkout for yourself 
-collet-kiln.yash-rajguru.workers.dev
+
+[Check it out for yourself](https://collet-kiln.yash-rajguru.workers.dev)
 
 
 A storefront for a small-batch lamp maker: six desk lamps in turned brass and stoneware. Every lamp is drawn in the
