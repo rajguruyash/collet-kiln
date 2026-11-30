@@ -1,4 +1,7 @@
 # Collet & Kiln
+checkout for yourself 
+collet-kiln.yash-rajguru.workers.dev
+
 
 A storefront for a small-batch lamp maker: six desk lamps in turned brass and stoneware. Every lamp is drawn in the
 browser (three.js), with no product photos. It is a demo shop: there are no real payments and nothing is sent anywhere.
