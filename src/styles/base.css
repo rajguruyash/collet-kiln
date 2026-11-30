@@ -1,0 +1,84 @@
+/* Base: ground, type, grid helpers, buttons, links, focus. Values come from tokens.css only. */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--bg); color: var(--text); scroll-behavior: auto; }
+body {
+  margin: 0; min-height: 100vh; overflow-x: hidden;
+  font: var(--fw-text) var(--fs-body)/var(--lh-body) var(--font-text); font-optical-sizing: auto;
+  background: var(--bg); color: var(--text); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+}
+/* Seeded clay grain over the whole ground (feTurbulence seed 7), 3.5% */
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: 100; pointer-events: none; opacity: var(--grain-opacity); mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+img, svg, canvas { display: block; max-width: 100%; }
+h1, h2, h3, h4, p, ol, ul, dl, dd, figure { margin: 0; }
+ol, ul { padding: 0; list-style: none; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+h1, h2, h3 {
+  font-family: var(--font-display); font-weight: var(--fw-display); line-height: var(--lh-display);
+  letter-spacing: var(--track-display); text-wrap: balance;
+}
+h1 { font-size: var(--fs-h1); }
+h2 { font-size: var(--fs-h2); }
+h3 { font-size: var(--fs-h3); }
+h1 em, h2 em, h3 em, .name__number + em { font-style: italic; font-weight: 400; }
+p { text-wrap: pretty; max-width: 62ch; }
+strong { font-weight: var(--fw-text-strong); }
+
+.stamp, .name__number {
+  font-family: var(--font-stamp); font-size: var(--fs-stamp); font-weight: 400; text-transform: uppercase;
+  letter-spacing: var(--track-stamp); line-height: 1.5;
+}
+.name__number { display: block; margin-bottom: 0.6em; color: var(--text-muted); font-style: normal; }
+.visually-hidden {
+  position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
+}
+.skip-link {
+  position: absolute; left: var(--grid-margin); top: 8px; z-index: 200; padding: 10px 16px; background: var(--c-soot); color: var(--c-bisque);
+  transform: translateY(-160%); transition: transform var(--dur-detent) var(--ease-detent);
+}
+.skip-link:focus-visible { transform: none; }
+
+/* Grid: sections are full-bleed; content sits in 12 / 8 / 4 columns inside the max width via --pad. */
+:root { --pad: max(var(--grid-margin), calc((100vw - var(--grid-max)) / 2 + var(--grid-margin))); }
+.grid { display: grid; grid-template-columns: repeat(var(--grid-cols), minmax(0, 1fr)); column-gap: var(--grid-gutter); padding-inline: var(--pad); }
+
+a { color: var(--link); text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+.text-link { color: var(--link); text-decoration: underline; text-decoration-color: currentColor; display: inline-block; min-height: 24px; padding-block: 2px; }
+/* Touch targets: every standalone link or control is at least 24 px tall */
+.site-footer p:has(> .text-link) + p:has(> .text-link) { margin-top: 4px; }
+.text-link:hover { text-decoration-thickness: 2px; }
+
+.button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.6em; min-height: 48px; padding: 12px 24px;
+  border: var(--hairline) solid currentColor; border-radius: var(--radius); background: transparent; color: var(--text);
+  font: var(--fw-text-strong) var(--fs-small)/1.2 var(--font-text); letter-spacing: 0.01em; text-decoration: none;
+  transition: background-color var(--dur-detent) var(--ease-detent), color var(--dur-detent) var(--ease-detent), transform var(--dur-detent) var(--ease-detent);
+}
+.button:hover { background: var(--c-soot); color: var(--c-bisque); border-color: var(--c-soot); }
+.button:active { transform: translateY(1px); }
+.button--buy { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.button--buy:hover { background: var(--c-soot); border-color: var(--c-soot); }
+.button--ghost { border-color: transparent; padding-inline: 8px; text-decoration: underline; text-underline-offset: 0.25em; }
+.button--ghost:hover { background: transparent; color: var(--text); border-color: transparent; text-decoration-thickness: 2px; }
+.button:disabled, .button[aria-disabled="true"] { opacity: 0.45; cursor: not-allowed; }
+
+:focus { outline: none; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: var(--radius); }
+.page:focus-visible { outline: none; }
+
+/* Dark ground: anything marked night swaps its role colours */
+.is-night, .hero, .featured, .product__hero {
+  --text: var(--text-on-dark); --text-muted: var(--text-muted-on-dark); --link: var(--c-ember); --focus: var(--focus-on-dark); --rule: var(--rule-on-dark);
+  background: var(--bg-dark); color: var(--text);
+}
+.is-night .button:hover, .hero .button:hover, .featured .button:hover, .product__hero .button:hover { background: var(--c-ember); color: var(--c-night); border-color: var(--c-ember); }
+
+[hidden] { display: none !important; }
+#app:focus, #app:focus-visible { outline: none; }
+
+/* Route change: the new page settles in. Durations drop to 0 under reduced motion (tokens.css). */
+@keyframes page-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+.page--enter > :not(.hero) { animation: page-in var(--dur-settle) var(--ease-settle) both; }

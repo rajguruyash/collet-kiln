@@ -1,0 +1,104 @@
+/* Collet & Kiln: design tokens. Owner: Lily. The ONE place for colour, type, easing and duration.
+   Contrast ratios (calculated, WCAG AA) are listed in company/03-brand.md. --c-brass is never text on light grounds. */
+:root {
+  /* Ground and ink */
+  --c-bisque: #EEE6D8;
+  --c-slip: #E3D8C6;
+  --c-soot: #1E1A16;
+  --c-kiln-ash: #5C5248;
+  --c-night: #14110E;
+  --c-night-dim-text: #B3A796;
+
+  /* Metal and light */
+  --c-brass: #B48A4E;
+  --c-brass-ink: #7A5726;
+  --c-brass-burnished: #C9A063;
+  --c-brass-blackened: #3B342C;
+  --c-ember: #E9B872;
+
+  /* Glazes */
+  --c-oxblood: #7A2E24;
+  --c-celadon: #A7B5A0;
+  --c-tenmoku: #3A2417;
+  --c-ash: #CFC6B4;
+  --c-glaze-bisque: #E3D8C6;
+
+  /* Roles */
+  --bg: var(--c-bisque);
+  --bg-panel: var(--c-slip);
+  --text: var(--c-soot);
+  --text-muted: var(--c-kiln-ash);
+  --link: var(--c-brass-ink);
+  --accent: var(--c-oxblood);
+  --on-accent: var(--c-bisque);
+  --rule: rgb(30 26 22 / 0.2);
+  --focus: var(--c-brass-ink);
+  --bg-dark: var(--c-night);
+  --text-on-dark: var(--c-bisque);
+  --text-muted-on-dark: var(--c-night-dim-text);
+  --rule-on-dark: var(--c-brass);
+  --focus-on-dark: var(--c-ember);
+  --grain-opacity: 0.035;
+
+  /* Type */
+  --font-display: "Cormorant Variable", "Cormorant", Georgia, serif;
+  --font-text: "Bricolage Grotesque Variable", "Bricolage Grotesque", system-ui, sans-serif;
+  --font-stamp: "IBM Plex Mono", ui-monospace, monospace;
+  --fs-stamp: 0.75rem;        /* 12px, uppercase, tracking 0.08em */
+  --fs-small: 0.875rem;
+  --fs-body: 1.0625rem;       /* 17px */
+  --fs-lede: clamp(1.25rem, 1.05rem + 0.8vw, 1.625rem);
+  --fs-h3: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem);
+  --fs-h2: clamp(2.5rem, 1.8rem + 3vw, 4.5rem);
+  --fs-h1: clamp(3.25rem, 2rem + 6vw, 8.5rem);
+  --lh-display: 0.95;
+  --lh-body: 1.55;
+  --track-display: -0.01em;
+  --track-stamp: 0.08em;
+  --fw-display: 360;
+  --fw-text: 420;
+  --fw-text-strong: 600;
+
+  /* Grid: 12 / 8 / 4 columns, 8px baseline */
+  --grid-cols: 12;
+  --grid-max: 1440px;
+  --grid-margin: clamp(16px, 5vw, 88px);
+  --grid-gutter: clamp(12px, 2vw, 28px);
+  --baseline: 8px;
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 40px;
+  --space-5: 64px;
+  --space-6: 104px;
+  --space-7: 168px;
+  --hairline: 1px;
+  --radius: 2px;              /* nearly square: machined, not bubbly */
+
+  /* Motion: "turned, not tossed". The only easings and durations in the project. */
+  --ease-settle: cubic-bezier(0.16, 1, 0.3, 1);     /* reveals, Flip card to product, arrivals */
+  --ease-weight: cubic-bezier(0.7, 0, 0.2, 1);      /* drawer, page wipes, anything with mass */
+  --ease-detent: cubic-bezier(0.34, 1.36, 0.64, 1); /* variant pick, steppers, toggles */
+  --dur-settle: 1100ms;
+  --dur-weight: 560ms;
+  --dur-detent: 200ms;
+  --stagger: 80ms;
+  --idle-turn-deg: 6;         /* ± degrees */
+  --idle-turn-period: 14s;
+  --idle-breath: 0.04;        /* ± glow intensity */
+  --idle-breath-period: 6s;
+}
+
+@media (max-width: 1024px) { :root { --grid-cols: 8; } }
+@media (max-width: 600px)  { :root { --grid-cols: 4; --fs-body: 1rem; } }
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-settle: 0ms;
+    --dur-weight: 0ms;
+    --dur-detent: 0ms;
+    --stagger: 0ms;
+    --idle-turn-deg: 0;
+    --idle-breath: 0;
+  }
+}

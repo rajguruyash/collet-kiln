@@ -1,0 +1,12 @@
+/* Every render: poster first, then the studio canvas fades over it (.is-drawn). The stage itself sets no size; views do. */
+.stage { position: relative; overflow: hidden; isolation: isolate; }
+.stage__poster, .stage__canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.stage__poster svg { width: 100%; height: 100%; }
+.stage__canvas { opacity: 0; transition: opacity var(--dur-settle) var(--ease-settle); }
+.stage__poster { transition: opacity var(--dur-settle) var(--ease-settle); }
+.stage.is-drawn .stage__canvas { opacity: 1; }
+.stage.is-drawn .stage__poster { opacity: 0; }
+.stage--card { aspect-ratio: 4 / 5; background: var(--c-slip); }
+.stage--detail { aspect-ratio: 4 / 5; }
+.stage--thumb { width: 72px; aspect-ratio: 4 / 5; background: var(--c-slip); flex: none; }
+.flip-ghost { position: fixed; z-index: 60; pointer-events: none; }

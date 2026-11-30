@@ -1,0 +1,79 @@
+/* Home: night hero, then dusk in reverse into the workshop, the process, the glazes, one featured lamp. */
+.hero, .story, .process, .featured {
+  display: grid; grid-template-columns: repeat(var(--grid-cols), minmax(0, 1fr)); column-gap: var(--grid-gutter); padding-inline: var(--pad);
+}
+
+.hero { position: relative; min-height: max(680px, 100svh); align-items: end; overflow: hidden; }
+.hero__stage, .product__stage {
+  -webkit-mask-image: linear-gradient(#000 78%, transparent), linear-gradient(to right, transparent, #000 14%);
+  -webkit-mask-composite: source-in; mask-image: linear-gradient(#000 78%, transparent), linear-gradient(to right, transparent, #000 14%);
+  mask-composite: intersect;
+}
+@media (max-width: 1024px) { .hero__stage, .product__stage { -webkit-mask-image: linear-gradient(#000 78%, transparent); mask-image: linear-gradient(#000 78%, transparent); } }
+.hero__stage { grid-column: 6 / -1; grid-row: 1 / span 2; align-self: start; margin-right: calc(-1 * var(--pad)); height: max(680px, 100svh); }
+.hero__text { grid-column: 1 / span 5; grid-row: 1; position: relative; z-index: 1; padding: var(--space-6) 0 var(--space-4); }
+.hero__stamp { color: var(--c-ember); margin-bottom: var(--space-3); }
+.hero__title { font-size: calc(var(--fs-h1) * 0.78); max-width: 11ch; }
+.hero__title em { color: var(--c-ember); }
+.hero__lede { margin-top: var(--space-3); font-size: var(--fs-lede); line-height: 1.4; color: var(--text-muted); max-width: 30ch; }
+.hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); margin-top: var(--space-4); }
+.hero__caption { grid-column: 1 / span 5; grid-row: 2; color: var(--text-muted); padding: var(--space-3) 0 var(--space-4); border-top: var(--hairline) solid var(--rule); align-self: end; }
+
+@media (max-width: 1024px) {
+  .hero { min-height: 0; align-items: start; }
+  .hero__stage { grid-column: 1 / -1; grid-row: 1; margin-inline: calc(-1 * var(--pad)); aspect-ratio: 1; height: auto; }
+  .hero__text { grid-column: 1 / -1; grid-row: 2; padding: 0 0 var(--space-4); margin-top: calc(-1 * var(--space-5)); }
+  .hero__caption { grid-column: 1 / -1; grid-row: 3; }
+}
+@media (max-width: 600px) { .hero__stage { aspect-ratio: 4 / 5; } .hero__text { margin-top: calc(-1 * var(--space-4)); } }
+
+/* Dusk in reverse: night bleeds down into bisque over the first 30 rows */
+.story {
+  padding-top: calc(var(--space-7) + 60px); padding-bottom: var(--space-6); row-gap: var(--space-4); align-items: end;
+  background: linear-gradient(var(--c-night) 0, #3a3129 70px, #9b8e7c 150px, var(--bg) 240px);
+}
+.story__note { grid-column: 1 / -1; color: var(--text-muted); }
+.story__body { grid-column: 1 / span 5; padding-bottom: var(--space-5); }
+.story__title { margin-bottom: var(--space-3); }
+.story__lede { font-size: var(--fs-lede); line-height: 1.4; margin-bottom: var(--space-2); }
+.story__figure { grid-column: 7 / -1; margin-right: calc(-1 * var(--pad)); }
+.story__caption { margin-top: var(--space-2); color: var(--text-muted); max-width: 52ch; }
+@media (max-width: 1024px) { .story__body { grid-column: 1 / span 5; } .story__figure { grid-column: 4 / -1; } }
+@media (max-width: 600px) { .story__body, .story__figure { grid-column: 1 / -1; } .story__figure { margin-left: calc(var(--pad) * -0); } }
+
+.process { padding-block: var(--space-6); row-gap: var(--space-5); }
+.process__title { grid-column: 3 / span 6; }
+.process__list { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--grid-gutter); counter-reset: step; }
+.process__step { border-top: var(--hairline) solid var(--rule); padding-top: var(--space-2); }
+.process__step:nth-child(even) { margin-top: var(--space-5); }
+.process__measure { color: var(--link); }
+.process__name { font-size: var(--fs-h3); font-style: italic; margin: var(--space-1) 0 var(--space-2); }
+.process__step p:last-child { font-size: var(--fs-small); color: var(--text-muted); }
+@media (max-width: 1024px) {
+  .process__title { grid-column: 1 / -1; }
+  .process__list { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-4); }
+  .process__step:nth-child(even) { margin-top: var(--space-3); }
+}
+@media (max-width: 600px) { .process__list { grid-template-columns: 1fr; } .process__step:nth-child(even) { margin-top: 0; } }
+
+.glaze { grid-column: 1 / -1; display: grid; grid-template-columns: 5fr 4fr 3fr; gap: var(--grid-gutter); align-items: start; margin-top: var(--space-4); }
+.glaze__block { display: flex; flex-direction: column; justify-content: space-between; min-height: 300px; padding: var(--space-3); border-radius: var(--radius); }
+.glaze__block:nth-child(2) { margin-top: var(--space-5); min-height: 260px; }
+.glaze__block:nth-child(3) { margin-top: var(--space-3); min-height: 220px; }
+.glaze__label { font-size: var(--fs-h3); }
+.glaze__block p { font-size: var(--fs-small); max-width: 34ch; }
+.glaze__block--celadon { background: var(--c-celadon); color: var(--c-soot); }
+.glaze__block--tenmoku { background: var(--c-tenmoku); color: var(--c-bisque); }
+.glaze__block--brass { background: var(--c-brass); color: var(--c-soot); }
+@media (max-width: 1024px) { .glaze { grid-template-columns: 1fr 1fr; } .glaze__block--brass { grid-column: 1 / -1; min-height: 180px; } }
+@media (max-width: 600px) { .glaze { grid-template-columns: 1fr; } .glaze__block:nth-child(n) { margin-top: 0; min-height: 200px; } }
+
+.featured { padding-block: var(--space-6); align-items: end; row-gap: var(--space-4); }
+.featured__stage { grid-column: 1 / span 7; margin-left: calc(-1 * var(--pad)); aspect-ratio: 5 / 4; }
+.featured__text { grid-column: 8 / -1; padding-bottom: var(--space-3); }
+.featured__text .stamp { color: var(--c-ember); margin-bottom: var(--space-2); }
+.featured__title { margin-bottom: var(--space-3); }
+.featured__text p { color: var(--text-muted); }
+.featured__price { font: 400 var(--fs-h3)/1 var(--font-display); color: var(--text) !important; margin: var(--space-3) 0; }
+.featured__text p:last-child { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-3); align-items: center; }
+@media (max-width: 1024px) { .featured__stage { grid-column: 1 / -1; margin-inline: calc(-1 * var(--pad)); } .featured__text { grid-column: 1 / -1; } }

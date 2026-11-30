@@ -1,0 +1,120 @@
+{
+  "brand": "Collet & Kiln",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "gloaming",
+      "name": "No. 01 Gloaming",
+      "line": "Turned brass column, 58 cm, undyed linen drum",
+      "category": "Brass lighting",
+      "price": 375,
+      "blurb": "Turned from a 2.1 kg bar of brass on the lathe at Longport. The linen drum throws a low pool of light across the desk and up the wall.",
+      "story": "The foot is 16 cm across. The shaft is 2.2 cm thick and takes about 40 minutes on the lathe, then it is brushed by hand along its length so the grain runs straight. The drum is 22 cm across, sewn from undyed linen, and lifts off the carrier so the inside can be wiped.",
+      "variants": [
+        { "id": "brass-satin", "name": "Raw brass", "swatch": "#B48A4E", "priceDelta": 0, "finish": "brass-satin" },
+        { "id": "brass-polished", "name": "Burnished", "swatch": "#C9A063", "priceDelta": 20, "finish": "brass-polished" },
+        { "id": "brass-blackened", "name": "Blackened", "swatch": "#3B342C", "priceDelta": 35, "finish": "brass-blackened" }
+      ],
+      "specs": {
+        "Material": "Solid brass, turned and brushed; undyed linen shade",
+        "Dimensions": "H 58 cm · foot Ø 16 cm · shade Ø 22 cm × H 18 cm",
+        "Light": "E26, 2700K dimmable LED, 6 W, 450 lm; inline dimmer on cord"
+      }
+    },
+    {
+      "id": "dimpsy",
+      "name": "No. 02 Dimpsy",
+      "line": "Stoneware dome, 30 cm, brass gallery ring",
+      "category": "Ceramic lighting",
+      "price": 210,
+      "blurb": "Cast, fired twice, glazed at the bench. Light leaves through the open base and lands in a warm ring on the surface below.",
+      "story": "The body is cast in two halves and the seam is sanded out by hand. It is bisque fired, glazed, then fired again. The brass ring at the rim holds the socket and gives the glaze a clean edge to stop against.",
+      "variants": [
+        { "id": "glaze-chalk", "name": "Bisque", "swatch": "#E3D8C6", "priceDelta": 0, "finish": "glaze-chalk" },
+        { "id": "glaze-celadon", "name": "Celadon", "swatch": "#A7B5A0", "priceDelta": 10, "finish": "glaze-celadon" },
+        { "id": "glaze-tenmoku", "name": "Tenmoku", "swatch": "#3A2417", "priceDelta": 25, "finish": "glaze-tenmoku" }
+      ],
+      "specs": {
+        "Material": "Stoneware, glazed; brass gallery ring",
+        "Dimensions": "H 30 cm · base Ø 24 cm",
+        "Light": "E26, 2700K dimmable LED, 4 W, 300 lm; inline dimmer on cord"
+      }
+    },
+    {
+      "id": "owl-light",
+      "name": "No. 03 Owl-light",
+      "line": "Two-joint brass task arm, 60 cm reach",
+      "category": "Brass lighting",
+      "price": 510,
+      "blurb": "Two machined joints carry a 12 cm head out 60 cm across the desk. The 14 cm base is weighted and stays flat under a page.",
+      "story": "The joints are set at the bench to close with an even pull, and each one is checked with a spring gauge. The head is turned from one billet and hides the bulb from the eye line. Allow about an hour of machining per lamp.",
+      "variants": [
+        { "id": "brass-satin", "name": "Raw brass", "swatch": "#B48A4E", "priceDelta": 0, "finish": "brass-satin" },
+        { "id": "brass-polished", "name": "Burnished", "swatch": "#C9A063", "priceDelta": 25, "finish": "brass-polished" },
+        { "id": "brass-blackened", "name": "Blackened", "swatch": "#3B342C", "priceDelta": 40, "finish": "brass-blackened" }
+      ],
+      "specs": {
+        "Material": "Machined brass, brushed; two pivot joints",
+        "Dimensions": "Reach 60 cm · base Ø 14 cm · head Ø 12 cm × H 14 cm",
+        "Light": "E26, 2700K dimmable LED, 9 W, 800 lm; inline dimmer on cord"
+      }
+    },
+    {
+      "id": "glim",
+      "name": "No. 04 Glim",
+      "line": "Low stoneware, brass cap, 28 cm wide",
+      "category": "Ceramic lighting",
+      "price": 245,
+      "blurb": "Thrown heavy and fired slowly, so it weighs more than it looks. Light leaves through a turned brass cap and spreads across the table.",
+      "story": "The body is 16 cm tall and 28 cm across, with a flat base that does not rock. The glaze is brushed on by hand, so the top and the sides take the light differently. The brass cap is one turned disc that holds the socket.",
+      "variants": [
+        { "id": "glaze-chalk", "name": "Bisque", "swatch": "#E3D8C6", "priceDelta": 0, "finish": "glaze-chalk" },
+        { "id": "glaze-celadon", "name": "Celadon", "swatch": "#A7B5A0", "priceDelta": 10, "finish": "glaze-celadon" },
+        { "id": "glaze-tenmoku", "name": "Tenmoku", "swatch": "#3A2417", "priceDelta": 25, "finish": "glaze-tenmoku" }
+      ],
+      "specs": {
+        "Material": "Stoneware, glazed; turned brass top cap",
+        "Dimensions": "H 16 cm · W 28 cm, oval footprint",
+        "Light": "E26, 2700K dimmable LED, 3.5 W, 250 lm; inline dimmer on cord"
+      }
+    },
+    {
+      "id": "cockshut",
+      "name": "No. 05 Cockshut",
+      "line": "Three stepped brass discs, 34 cm, opal top",
+      "category": "Brass lighting",
+      "price": 435,
+      "blurb": "Three discs step down from 18 cm to 9 cm across, each cut to its own thickness. An opal top turns the bulb into an even, low glow.",
+      "story": "The discs are turned separately and pressed onto one brass spine, so each joint shows. The glass top is opal, so the bulb never shows, only its light. Every disc is brushed along its turning lines before it goes on the spine.",
+      "variants": [
+        { "id": "brass-satin", "name": "Raw brass", "swatch": "#B48A4E", "priceDelta": 0, "finish": "brass-satin" },
+        { "id": "brass-polished", "name": "Burnished", "swatch": "#C9A063", "priceDelta": 20, "finish": "brass-polished" },
+        { "id": "brass-blackened", "name": "Blackened", "swatch": "#3B342C", "priceDelta": 35, "finish": "brass-blackened" }
+      ],
+      "specs": {
+        "Material": "Solid brass discs, brushed; opal glass top",
+        "Dimensions": "H 34 cm · discs Ø 18 / 13 / 9 cm",
+        "Light": "E26, 2700K dimmable LED, 5 W, 350 lm; inline dimmer on cord"
+      }
+    },
+    {
+      "id": "dimmet",
+      "name": "No. 06 Dimmet",
+      "line": "Stoneware cylinder, 30° cut, 26 cm tall edge",
+      "category": "Ceramic lighting",
+      "price": 245,
+      "blurb": "A stoneware cylinder cut across at 30 degrees, so the top runs on a slant and the light leaves through the cut face. A brass ring at the base holds the tilt.",
+      "story": "The cut is made after the first firing, and the cut edge is dipped twice, so it reads darker than the body. Set it beside a notebook and the light falls where you are writing. The tall edge is 26 cm; the short edge is 18 cm.",
+      "variants": [
+        { "id": "glaze-chalk", "name": "Bisque", "swatch": "#E3D8C6", "priceDelta": 0, "finish": "glaze-chalk" },
+        { "id": "glaze-celadon", "name": "Celadon", "swatch": "#A7B5A0", "priceDelta": 10, "finish": "glaze-celadon" },
+        { "id": "glaze-tenmoku", "name": "Tenmoku", "swatch": "#3A2417", "priceDelta": 25, "finish": "glaze-tenmoku" }
+      ],
+      "specs": {
+        "Material": "Stoneware, glazed; brass base ring and tilt hinge",
+        "Dimensions": "H 26 cm tall edge, 18 cm short edge · Ø 14 cm",
+        "Light": "E26, 2700K dimmable LED, 4 W, 300 lm; inline dimmer on cord"
+      }
+    }
+  ]
+}
