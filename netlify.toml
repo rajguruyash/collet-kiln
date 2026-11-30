@@ -1,0 +1,5 @@
+# Netlify: unknown paths get index.html, so the site's own router can show its pages.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

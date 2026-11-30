@@ -44,8 +44,9 @@ It is a static site.
 
 Pages are routed in the browser, so the host must answer every unknown path with `index.html`:
 
+- **Cloudflare Workers:** set up in `wrangler.jsonc`. Build command `npm run build`, deploy command `npx wrangler deploy`.
 - **Vercel:** set up in `vercel.json`.
-- **Netlify:** set up in `public/_redirects`.
+- **Netlify:** set up in `netlify.toml`.
 - **Cloudflare Pages:** works as it is.
 - **GitHub Pages:** not set up. It needs a base path and a 404 fallback.
 

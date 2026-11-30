@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers: publish the built site as static files. Unknown paths get index.html, so the
+  // site's own router can show /collection, /product/<id> and /checkout.
+  "name": "collet-kiln",
+  "compatibility_date": "2026-11-27",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
